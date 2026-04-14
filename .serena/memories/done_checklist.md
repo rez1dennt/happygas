@@ -1,0 +1,1 @@
+After changes, verify by reviewing `git diff` and checking the static page in a browser. No automated tests, formatter, or linter were detected in the repository.

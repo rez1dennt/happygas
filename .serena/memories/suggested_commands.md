@@ -1,0 +1,1 @@
+Windows-oriented commands for this project: `Get-ChildItem` to inspect files, `rg <pattern>` for fast text search, `git status` / `git diff` for changes. No build/test/lint commands were detected. To run locally, open `index.html` in a browser or serve the folder with a simple static server if needed.

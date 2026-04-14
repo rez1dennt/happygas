@@ -1,0 +1,1 @@
+Project: static website in C:\Users\bahti\Documents\АЗОТ ЗАКАЗ САЙТ. Purpose appears to be a simple website/order-page project. Structure is minimal: root contains index.html and style.css, plus images/ and .serena/. No package.json, composer.json, or README were found, so there is no detected JS/PHP build system. Likely stack: plain HTML/CSS with static assets.

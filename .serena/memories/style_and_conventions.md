@@ -1,0 +1,1 @@
+No explicit repo-specific style guide was found. Current project layout suggests a straightforward static-site convention: HTML in `index.html`, styling in `style.css`, images in `images/`. Preserve existing structure and naming unless the user asks for refactor.
